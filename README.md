@@ -9,12 +9,12 @@
   <img src="./assets/snake-1.svg" alt="Snake Animation Top" />
 </p>
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Workbench&size=24&duration=1&pause=0&repeat=false&color=FF0000&center=true&vCenter=true&width=500&height=40&lines=GitHub+Stats+%26+Activity" alt="GitHub Stats & Activity" />
   <br>
   <a href="https://github.com/tjahmbeling"><img src="https://awesome-github-stats.azurewebsites.net/user-stats/tjahmbeling?cardType=github&theme=dark&Title=ff0000&Text=ff0000&Icon=ff0000&Ring=ff0000&fontFamily=Workbench&preferLogin=false" alt="My Awesome Stats" height="150" /></a>
-  <!-- <a href="https://github.com/tjahmbeling"><img src="https://streak-stats.demolab.com/?user=tjahmbeling&theme=dark&hide_border=false&title_color=ff0000&icon_color=ff0000&ring=ff0000&fire=ff0000" alt="GitHub Streak" height="150" /></a> -->
-</div>
+  <a href="https://github.com/tjahmbeling"><img src="https://streak-stats.demolab.com/?user=tjahmbeling&theme=dark&hide_border=false&title_color=ff0000&icon_color=ff0000&ring=ff0000&fire=ff0000" alt="GitHub Streak" height="150" /></a>
+</div> -->
 
 <p align="center">
   <img src="./assets/snake-2.svg" alt="Snake Animation Mid-Top" />
