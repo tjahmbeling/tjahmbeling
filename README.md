@@ -9,6 +9,12 @@
   <img src="./assets/snake-1.svg" alt="Snake Animation Top" />
 </p>
 
+<div align="center">
+  <p align="center">
+    <img src="https://streak-stats.demolab.com/?user=tjahmbeling&theme=monokai&hide_border=true&cache_seconds=86400" alt="tjahmbeling's GitHub Streak" width="49%" />
+  </p>
+</div>
+
 <!-- <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Workbench&size=24&duration=1&pause=0&repeat=false&color=FF0000&center=true&vCenter=true&width=500&height=40&lines=GitHub+Stats+%26+Activity" alt="GitHub Stats & Activity" />
   <br>
